@@ -1,181 +1,237 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Stackarius&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Full-Stack%20Web%20%C2%B7%20Cross-Platform%20Mobile&descSize=17&descAlignY=58" alt="Stackarius banner" />
+# STACKARIUS
 
-<a href="https://github.com/Stackarius">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=3ECF8E&center=true&vCenter=true&width=640&lines=I+build+production-minded+digital+products;Web+%C2%B7+Mobile+%C2%B7+Backend+systems;Build+useful+things.+Ship+them.+Improve+them." alt="Typing animation" />
-</a>
+### SOFTWARE DEVELOPER · FULL-STACK · MOBILE
+
+Building digital products, engineering backend systems,
+and turning complex ideas into working software.
 
 <br/>
 
-<a href="https://github.com/Stackarius"><img src="https://img.shields.io/github/followers/Stackarius?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
-<a href="https://github.com/Stackarius?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20Repositories-3ECF8E?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-<a href="https://twitter.com/Stackarius"><img src="https://img.shields.io/badge/X-@Stackarius-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" /></a>
-<a href="mailto:opepoju@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Stackarius">
+  <img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://twitter.com/Stackarius">
+  <img src="https://img.shields.io/badge/X-181818?style=flat-square&logo=x&logoColor=white" />
+</a>
+<a href="mailto:opepoju@gmail.com">
+  <img src="https://img.shields.io/badge/Email-181818?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://stackarius.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-181818?style=flat-square&logo=vercel&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**I don't just build interfaces. I build systems that make products work.**
 
 </div>
 
+---
+
+## 01 / PROFILE
+
+I'm a software developer interested in the engineering behind useful digital products.
+
+My work spans full-stack web development, cross-platform mobile applications, backend architecture, database design, and practical AI experimentation.
+
+I enjoy taking an idea from an initial concept through architecture, implementation, deployment, and continuous improvement.
+
+Currently strengthening my backend engineering and system design skills while building products with real-world use cases.
+
 <br/>
 
-## 👋 About
+| ENGINEERING AREA | WHAT I BUILD |
+|:--|:--|
+| Web Engineering | Full-stack applications, responsive interfaces, product experiences |
+| Mobile Engineering | Cross-platform applications with Flutter and Dart |
+| Backend Engineering | REST APIs, authentication, business logic, database-driven systems |
+| Data & Infrastructure | PostgreSQL, relational modelling, application deployment |
+| Emerging Technology | AI-assisted workflows and intelligent application prototypes |
 
-I'm a software developer focused on building **useful, maintainable products** rather than just writing code.
+---
 
-I care about clean architecture, pragmatic engineering, good UX, and **shipping**.
-
-| 🌐 Web | 📱 Mobile | ⚙️ Backend | 🧠 Emerging |
-| :--- | :--- | :--- | :--- |
-| Full-stack web applications | Cross-platform mobile applications | REST APIs and backend systems | AI/ML-powered product prototypes |
-| Developer tooling and reusable components | Offline-first, polished UX | PostgreSQL and data-driven applications | Practical AI integrations |
-
-<br/>
-
-## 🛠️ Core Stack
+## 02 / TECHNOLOGY
 
 **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6"/>
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=0175C2"/>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=00599C"/>
 </p>
 
 **Web & Backend**
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=next.js&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933"/>
+  <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688"/>
 </p>
 
-**Mobile**
+**Mobile Development**
 
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=for-the-badge&logo=riverpod&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=02569B"/>
+  <img src="https://img.shields.io/badge/Riverpod-161B22?style=flat-square&logo=riverpod&logoColor=00B4AB"/>
 </p>
 
-**Tools & Infrastructure**
+**Databases & Infrastructure**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1"/>
+  <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3ECF8E"/>
+  <img src="https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032"/>
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF"/>
 </p>
 
-<br/>
+---
 
-## 🚀 Selected Work
+## 03 / SELECTED ENGINEERING WORK
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🛍️ CampSwap</h3>
-      <p>Student-focused marketplace for buying and selling new and second-hand products within campus communities.</p>
-      <p>Built around the realities of student commerce: seller profiles, product listings, marketplace discovery, and transaction infrastructure.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🌸 Flowra</h3>
-      <p>A cross-platform cycle tracking and women's wellness application.</p>
-      <p>Focused on an offline-first mobile experience, local data persistence, intuitive tracking flows, and a polished mobile UX.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square&logo=riverpod&logoColor=white" />
-        <img src="https://img.shields.io/badge/Hive-FFC107?style=flat-square&logoColor=black" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>📈 Trading AI</h3>
-      <p>AI-assisted trading research and market-analysis prototype.</p>
-      <p>An experimental system exploring automated market analysis, trading signals, demand/supply concepts, and Telegram-based alerts.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI%2FML-8A2BE2?style=flat-square" />
-        <img src="https://img.shields.io/badge/Web%20Dashboard-444?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/Stackarius/my-trading-ai-v"><b>View project →</b></a></p>
-    </td>
-  </tr>
-</table>
+Projects built around actual problems, product thinking, and practical software engineering.
 
-<br/>
+### 01 — CampSwap
+**Campus Commerce · Full-Stack Web Application**
 
-## 🧪 Other Projects
+A student-focused marketplace designed to simplify buying and selling new and second-hand products within campus communities.
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**Dart Course**](https://github.com/Stackarius/dart-course) | Dart learning projects, experiments, and language patterns | `Dart` |
-| [**Car Rental**](https://github.com/Stackarius/car-rental-app-ejs) | Server-rendered car rental prototype | `Node.js` · `EJS` |
-| [**Task Manager**](https://github.com/Stackarius/web_task_manager) | Web-based task management application | `JavaScript` |
-| [**Lost & Found**](https://github.com/Stackarius/lost-and-found-app) | Full-stack lost and found application | `TypeScript` |
-| [**Vault Crypto Tracker**](https://github.com/Stackarius/vault_crypto_tracker) | Cryptocurrency and portfolio tracking application | `Dart` |
+- Campus-oriented marketplace discovery.
+- Buyer and seller experiences.
+- Product listings and seller profiles.
+- Transaction and marketplace infrastructure.
 
-<br/>
+`Next.js` `TypeScript` `Supabase` `PostgreSQL`
 
-## 🧭 Engineering Focus
+---
+
+### 02 — Flowra
+**Mobile Engineering · Women's Wellness**
+
+A cross-platform menstrual cycle tracking application built around privacy-conscious, offline-first mobile experiences.
+
+- Local-first data persistence.
+- Cycle tracking and prediction logic.
+- Daily health logging and calendar experiences.
+- State management and scheduled notifications.
+
+`Flutter` `Dart` `Riverpod` `Hive`
+
+---
+
+### 03 — Court Case Scheduling & Tracking System
+**Full-Stack Engineering · Decision Support Systems**
+
+A web-based court case management platform designed to support case scheduling, tracking, and priority-based case management.
+
+- Structured case management and scheduling.
+- Relational database design.
+- RESTful backend architecture.
+- Explainable case prioritisation using a weighted scoring approach.
+
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma`
+
+---
+
+### 04 — Trading AI
+**Experimental Engineering · Market Analysis**
+
+An experimental trading research prototype exploring automated market analysis, trading signals, and notification workflows.
+
+`Python` `FastAPI` `AI/ML` `Telegram API`
+
+[Explore repository →](https://github.com/Stackarius/my-trading-ai-v)
+
+---
+
+## 04 / ADDITIONAL PROJECTS
+
+| PROJECT | ENGINEERING FOCUS | TECHNOLOGY |
+|:--|:--|:--|
+| [Car Rental](https://github.com/Stackarius/car-rental-app-ejs) | Server-rendered web application | Node.js, EJS |
+| [Hotel Management System](https://github.com/Stackarius/hotel-management-system) | Sever-rendered web application | Node.js, EJS |
+| [Vows&vibes](https://github.com/Stackarius/vows-vibes) | Web application | Next.js |
+
+---
+
+## 05 / ENGINEERING PHILOSOPHY
 
 ```text
-Product Engineering
-├── Web Applications
-├── Cross-Platform Mobile
-├── Backend & APIs
-├── Databases & Data Modeling
-├── AI/ML Prototyping
-└── Developer Tooling
+Understand the problem
+        ↓
+Design the system
+        ↓
+Build the solution
+        ↓
+Test the assumptions
+        ↓
+Deploy and observe
+        ↓
+Iterate with purpose
 ```
 
-I'm particularly interested in the intersection of **software engineering, product development, and emerging technology**.
+A few principles guide my work:
 
-<br/>
+- **Pragmatism over unnecessary complexity.** Choose solutions that fit the problem.
+- **Architecture with purpose.** Build systems that remain understandable as they grow.
+- **User experience matters.** Good engineering should translate into usable products.
+- **Ownership matters.** Understand the complete lifecycle, not just the code you write.
+- **Continuous improvement.** Treat every project as an opportunity to become a better engineer.
 
-## 🌱 Currently
+---
 
-- 🔨 Building and refining full-stack and cross-platform applications
-- 🏗️ Going deeper into backend architecture and system design
-- 🤖 Exploring practical AI integrations
-- 🧹 Improving engineering fundamentals and code quality
-- 🚢 Turning prototypes into production-ready software
+## 06 / CURRENT DIRECTION
 
-<br/>
+Currently investing in:
 
-## 📊 GitHub Stats
+- Backend engineering and API architecture.
+- PostgreSQL, relational database design, and query optimisation.
+- Authentication, authorisation, and application security.
+- System design and scalable application architecture.
+- Practical AI integration and decision-support systems.
+
+Interested in collaborating on meaningful software products, engineering challenges, and opportunities to contribute to strong development teams.
+
+---
+
+## 07 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Stackarius&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stackarius&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Stackarius&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=3ECF8E&rank_icon=github" />
 
-<img src="https://streak-stats.demolab.com?user=Stackarius&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stackarius&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Stackarius&hide_border=true&background=0D1117&ring=3ECF8E&fire=3ECF8E&currStreakLabel=FFFFFF&sideLabels=9CA3AF&dates=6B7280" />
 
 </div>
 
-<br/>
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/Stackarius"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://twitter.com/Stackarius"><img src="https://img.shields.io/badge/Twitter%20%2F%20X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="mailto:opepoju@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="footer" />
+### LET'S BUILD SOMETHING THAT MATTERS.
 
-<sub><b>Build useful things. Ship them. Improve them.</b></sub>
+Open to engineering opportunities, technical collaboration, and interesting problems.
+
+<br/>
+
+<a href="mailto:opepoju@gmail.com">
+  <img src="https://img.shields.io/badge/GET_IN_TOUCH-3ECF8E?style=for-the-badge&logo=gmail&logoColor=0D1117"/>
+</a>
+
+<br/><br/>
+
+<sub>Designed with intent. Engineered with purpose. Built to ship.</sub>
 
 </div>
